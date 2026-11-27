@@ -11,6 +11,7 @@
    При ~80–90k токенов делать summary и начинать новую сессию. Снижает 14-дневный cost примерно в 3 раза.  
    **Подробное объяснение:** [docs/handover-variant-1.md](handover-variant-1.md)  
    **Техническая реализация гибрида:** [docs/handover-hybrid-implementation.md](handover-hybrid-implementation.md)  
+   **Временный агент (обход ограничения нового чата):** [docs/handover-temp-agent.md](handover-temp-agent.md)  
    **Протокол теста (до/после/дельта):** [docs/handover-test-protocol.md](handover-test-protocol.md)
 
 3. **Минимизировать bot-to-bot**  
@@ -40,6 +41,7 @@
 - One-shot скрипты вместо multi-turn subagent loops.
 - Строгий контроль частоты wake-ups в Orchestrator.
 - **Handover после каждого крупного прогона клипа** — гибридная схема: [handover-hybrid-implementation.md](handover-hybrid-implementation.md).
+- **Временный агент для сброса контекста:** [handover-temp-agent.md](handover-temp-agent.md).
 - **Тест эффекта:** [handover-test-protocol.md](handover-test-protocol.md).
 
 ## Дополнительно
