@@ -8,7 +8,8 @@
    Короткий файл (≤60 строк) с текущим состоянием и standing decisions. Бот читает его в начале, а не историю чата.
 
 2. **Handover / свежий чат**  
-   При ~90k токенов делать summary и начинать новую сессию. Снижает 14-дневный cost примерно в 3 раза.
+   При ~80–90k токенов делать summary и начинать новую сессию. Снижает 14-дневный cost примерно в 3 раза.  
+   **Подробное объяснение, шаблон summary и варианты реализации:** [docs/handover-variant-1.md](handover-variant-1.md)
 
 3. **Минимизировать bot-to-bot**  
    Правило: «Only message other bots when you need something from them. Batch updates into one message. No thanks or ack replies.»  
@@ -36,6 +37,7 @@
 - Shared STATUS.md на файловой системе хоста.
 - One-shot скрипты вместо multi-turn subagent loops.
 - Строгий контроль частоты wake-ups в Orchestrator.
+- **Handover после каждого крупного прогона клипа** (см. [handover-variant-1.md](handover-variant-1.md)).
 
 ## Дополнительно
 
