@@ -9,7 +9,8 @@
 
 2. **Handover / свежий чат**  
    При ~80–90k токенов делать summary и начинать новую сессию. Снижает 14-дневный cost примерно в 3 раза.  
-   **Подробное объяснение, шаблон summary и варианты реализации:** [docs/handover-variant-1.md](handover-variant-1.md)
+   **Подробное объяснение:** [docs/handover-variant-1.md](handover-variant-1.md)  
+   **Техническая реализация гибрида (бот пишет summary → Orchestrator открывает новый чат):** [docs/handover-hybrid-implementation.md](handover-hybrid-implementation.md)
 
 3. **Минимизировать bot-to-bot**  
    Правило: «Only message other bots when you need something from them. Batch updates into one message. No thanks or ack replies.»  
@@ -37,7 +38,7 @@
 - Shared STATUS.md на файловой системе хоста.
 - One-shot скрипты вместо multi-turn subagent loops.
 - Строгий контроль частоты wake-ups в Orchestrator.
-- **Handover после каждого крупного прогона клипа** (см. [handover-variant-1.md](handover-variant-1.md)).
+- **Handover после каждого крупного прогона клипа** — гибридная схема: [handover-hybrid-implementation.md](handover-hybrid-implementation.md).
 
 ## Дополнительно
 
